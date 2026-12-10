@@ -1,24 +1,24 @@
 {
   "checks": {
     "api": {
-      "checked_at": "2026-12-10T08:30:25Z",
+      "checked_at": "2026-12-10T08:35:24Z",
       "code": 200,
       "error": null,
-      "latency_ms": 201,
+      "latency_ms": 68,
       "status": "operational"
     },
     "mcp": {
-      "checked_at": "2026-12-10T08:30:25Z",
+      "checked_at": "2026-12-10T08:35:24Z",
       "code": 200,
       "error": null,
-      "latency_ms": 275,
+      "latency_ms": 155,
       "status": "operational"
     },
     "website": {
-      "checked_at": "2026-12-10T08:30:25Z",
+      "checked_at": "2026-12-10T08:35:24Z",
       "code": 200,
       "error": null,
-      "latency_ms": 398,
+      "latency_ms": 214,
       "status": "operational"
     }
   },
@@ -129,8 +129,8 @@
         288
       ],
       "2026-12-10": [
-        103,
-        103
+        104,
+        104
       ]
     },
     "mcp": {
@@ -239,8 +239,8 @@
         288
       ],
       "2026-12-10": [
-        103,
-        103
+        104,
+        104
       ]
     },
     "website": {
@@ -349,10 +349,10 @@
         288
       ],
       "2026-12-10": [
-        103,
-        103
+        104,
+        104
       ]
     }
   },
-  "last_run": "2026-12-10T08:30:25Z"
+  "last_run": "2026-12-10T08:35:24Z"
 }
